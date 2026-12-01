@@ -1,0 +1,6 @@
+{
+  "name": "Sunrise Portable Studio",
+  "description": "Configure, audit, and package a zero-footprint offline Sunrise Launcher distributable ZIP with Microsoft gates removed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
